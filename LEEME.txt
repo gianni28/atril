@@ -1,0 +1,5 @@
+ATRIL
+Publicar: sube todo el contenido de esta carpeta a un repo de GitHub y conectalo a Netlify (netlify.toml ya trae la configuracion).
+Arrastrar solo "site" a Netlify tambien sirve, pero sin la funcion que abre links de otros sitios.
+La clave de links no esta en estos archivos, solo su huella (netlify/functions/link.mjs).
+Motor de partituras: webmscore (GPL-3). PDF: pdf.js (Apache-2.0). Sonidos: FluidR3Mono (MIT). Letras: OFL.
